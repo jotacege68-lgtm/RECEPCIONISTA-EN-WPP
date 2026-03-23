@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S.T.O. - Servicio Técnico Optimizado</title>
+    <style>
+        /* Estética "Industrial Pro": Gris Oxford, Blanco y Naranja de Alerta */
+        body { 
+            font-family: 'Inter', -apple-system, sans-serif; 
+            background-color: #1a1a1b; 
+            color: #e2e8f0; 
+            margin: 0; 
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .container { max-width: 400px; width: 100%; }
+        
+        .header { text-align: left; border-left: 4px solid #f97316; padding-left: 15px; margin: 30px 0; }
+        .logo { font-size: 22px; font-weight: 900; letter-spacing: 1px; color: #ffffff; }
+        .status-badge { display: inline-block; background: #22c55e; color: #052e16; font-size: 10px; font-weight: bold; padding: 2px 8px; border-radius: 4px; margin-top: 5px; text-transform: uppercase; }
+
+        /* Botones de Función Técnica */
+        .tool-card { 
+            background: #27272a; 
+            border: 1px solid #3f3f46; 
+            border-radius: 8px; 
+            padding: 18px; 
+            margin-bottom: 12px; 
+            display: flex; 
+            flex-direction: column;
+            text-decoration: none; 
+            color: inherit; 
+            transition: 0.2s;
+        }
+        .tool-card:active { background: #3f3f46; transform: translateY(2px); }
+        
+        .tool-title { font-weight: 700; font-size: 16px; color: #f97316; margin-bottom: 4px; display: flex; align-items: center; }
+        .tool-desc { font-size: 13px; color: #a1a1aa; line-height: 1.4; }
+
+        /* Botón de Acción Principal */
+        .btn-call { 
+            display: block; 
+            background: #f97316; 
+            color: #ffffff; 
+            padding: 18px; 
+            border-radius: 8px; 
+            text-decoration: none; 
+            font-weight: 800; 
+            margin-top: 25px; 
+            text-align: center;
+            box-shadow: 0 4px 0 #c2410c;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">TECH-REPAIR MONTEVIDEO</div>
+            <div class="status-badge">Recepción Abierta</div>
+        </div>
+
+        <a href="https://wa.me/59895738828?text=CONSULTA%20DE%20ESTADO:%20Hola!%20Mi%20Nro%20de%20Orden%20es:%20[ESCRIBE%20AQUÍ]%20y%20quiero%20saber%20si%20mi%20equipo%20está%20listo." class="tool-card">
+            <span class="tool-title">🔍 Consultar Estado de Equipo</span>
+            <span class="tool-desc">Ingresa tu número de boleta para saber si ya puedes pasar a retirar.</span>
+        </a>
+
+        <a href="https://wa.me/59895738828?text=PRESUPUESTO%20PANTALLA:%20Hola!%20Necesito%20precio%20para%20cambio%20de%20módulo/vidrio.%20Modelo:%20[ESCRIBE%20MODELO]" class="tool-card">
+            <span class="tool-title">📱 Cambio de Pantalla / Vidrio</span>
+            <span class="tool-desc">Cotización inmediata enviando marca y modelo de tu celular.</span>
+        </a>
+
+        <a href="https://wa.me/59895738828?text=OTRA%20FALLA:%20Hola!%20Mi%20equipo%20tiene%20un%20problema%20de%20[BATERÍA/PIN/AGUA/OTRO].%20Modelo:%20" class="tool-card">
+            <span class="tool-title">🛠️ Otras Reparaciones</span>
+            <span class="tool-desc">Baterías, pines de carga, equipos mojados o fallas de placa.</span>
+        </a>
+
+        <a href="https://wa.me/59895738828?text=Hola!%20Quiero%20hablar%20con%20un%20técnico%20por%20otro%20tema." class="btn-call">
+            HABLAR CON UN TÉCNICO
+        </a>
+
+        <p style="text-align: center; font-size: 10px; color: #52525b; margin-top: 40px; text-transform: uppercase; letter-spacing: 2px;">
+            Sistema de Recepción Digital<br>Optimización de Flujo de Trabajo
+        </p>
+    </div>
+
+</body>
+</html>
